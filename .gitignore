@@ -1,0 +1,6 @@
+__pycache__/
+backend/uploads/
+resultats/
+*.jpg
+*.png
+.env
